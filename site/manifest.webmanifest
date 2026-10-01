@@ -1,0 +1,14 @@
+{
+  "name": "Alıyoo",
+  "short_name": "Alıyoo",
+  "description": "İhtiyacına ve bütçene uygun ürün fiyatlarını karşılaştır.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#0C376C",
+  "icons": [
+    { "src": "/assets/aliyoo-app-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/aliyoo-app-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/assets/aliyoo-app-icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
