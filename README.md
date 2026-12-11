@@ -1,12 +1,8 @@
-<img src="docs/portfolio-cover.webp" alt="Concept illustration for Alıyoo" width="180" align="right" />
-
 # Alıyoo
 
 Compare offers across groceries, electronics and home appliances, then continue to the retailer that fits your needs.
 
 **TypeScript · HTML · esbuild · Worker runtime**
-
-<br clear="all" />
 
 ## Product
 
